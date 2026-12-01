@@ -1,0 +1,88 @@
+{
+  "id": "./",
+  "name": "Hub de Provedores · OpenBot",
+  "short_name": "Hub",
+  "description": "Atalhos para os painéis de créditos, uso e chaves dos provedores conectados.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "background_color": "#f6f6f8",
+  "theme_color": "#f6f6f8",
+  "categories": [
+    "developer",
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "OpenRouter · créditos",
+      "short_name": "OpenRouter",
+      "url": "https://openrouter.ai/credits",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "DeepSeek · uso",
+      "short_name": "DeepSeek",
+      "url": "https://platform.deepseek.com/usage",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Cloudflare · tokens",
+      "short_name": "Cloudflare",
+      "url": "https://dash.cloudflare.com/profile/api-tokens",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Vercel · projetos",
+      "short_name": "Vercel",
+      "url": "https://vercel.com/dashboard",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
